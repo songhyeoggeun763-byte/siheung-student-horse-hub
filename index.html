@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시흥 학생승마 신청 허브</title>
+<link rel="stylesheet" href="css/organic.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="hub-card">
+
+    <!-- Brand mark -->
+    <div class="brand">
+      <div class="brand-badge">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 20v-4a5 5 0 0 1 2-4l1.2-.9-.7-2.3a1 1 0 0 1 1.3-1.2l2 .7.5-1.5a1 1 0 0 1 1.8-.2l1 1.7c2.3.2 4 2.1 4 4.4v3a2 2 0 0 1-2 2h-1" />
+          <path d="M5 12.5c-1 0-2-.8-2-2" />
+          <path d="M7.5 8 6 6.5" />
+          <circle cx="9.3" cy="9" r=".3" fill="currentColor" />
+        </svg>
+      </div>
+      <div class="brand-title">시흥 학생승마</div>
+      <div class="brand-subtitle">시흥관내 학교·청소년 대상</div>
+    </div>
+
+    <!-- Tiles -->
+    <div class="tiles">
+
+      <!-- Tile 1: 신청서 -->
+      <div class="tile-wrap">
+        <button type="button" class="tile" id="tile-1-btn" aria-expanded="true" aria-controls="tile-1-panel">
+          <div class="tile-icon tile-icon--accent">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+              <path d="M12 11h4" />
+              <path d="M12 16h4" />
+              <path d="M8 11h.01" />
+              <path d="M8 16h.01" />
+            </svg>
+          </div>
+          <div class="tile-text">
+            <div class="tile-title">학생승마 신청서</div>
+            <div class="tile-desc">이름·학교·학년 등 기본정보 입력</div>
+          </div>
+          <svg class="icon tile-chevron chevron-down is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+          <svg class="icon tile-chevron chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+        </button>
+        <div class="tile-panel" id="tile-1-panel" role="region" aria-labelledby="tile-1-btn">
+          <a class="btn btn-primary btn-block" href="#" target="_blank" rel="noopener" style="text-decoration: none;" id="application-link">신청서 작성하기</a>
+          <span class="tag tag-outline" style="align-self: flex-start;" id="application-pending-tag">구글폼 링크 연결 예정</span>
+        </div>
+      </div>
+
+      <!-- Tile 2: 보험가입정보 -->
+      <div class="tile-wrap">
+        <button type="button" class="tile" id="tile-2-btn" aria-expanded="false" aria-controls="tile-2-panel">
+          <div class="tile-icon tile-icon--accent-2">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <div class="tile-text">
+            <div class="tile-title">보험가입정보 입력</div>
+            <div class="tile-desc">보호자 연락처 등 준비 후 입력</div>
+          </div>
+          <svg class="icon tile-chevron chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+          <svg class="icon tile-chevron chevron-up is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+        </button>
+        <div class="tile-panel" id="tile-2-panel" role="region" aria-labelledby="tile-2-btn" hidden>
+          <ul class="tile-taglist">
+            <li class="tag tag-neutral">학교</li>
+            <li class="tag tag-neutral">이름</li>
+            <li class="tag tag-neutral">주민등록번호</li>
+            <li class="tag tag-neutral">보호자 이름</li>
+            <li class="tag tag-neutral">보호자 연락처</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#" target="_blank" rel="noopener" style="text-decoration: none;" id="insurance-link">보험정보 입력하기</a>
+          <span class="tag tag-outline" style="align-self: flex-start;" id="insurance-pending-tag">구글폼 링크 연결 예정</span>
+          <iframe id="insurance-embed" class="insurance-embed is-hidden" title="보험가입정보 입력 폼" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Tile 3: 입금 안내 -->
+      <div class="tile-wrap">
+        <button type="button" class="tile" id="tile-3-btn" aria-expanded="false" aria-controls="tile-3-panel">
+          <div class="tile-icon tile-icon--accent">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+              <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+            </svg>
+          </div>
+          <div class="tile-text">
+            <div class="tile-title">입금 안내</div>
+            <div class="tile-desc">하나은행 계좌로 입금</div>
+          </div>
+          <svg class="icon tile-chevron chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+          <svg class="icon tile-chevron chevron-up is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+        </button>
+        <div class="tile-panel" id="tile-3-panel" role="region" aria-labelledby="tile-3-btn" hidden>
+          <div class="deposit-box">
+            <div class="deposit-row">
+              <span class="deposit-label">은행</span>
+              <span class="deposit-value" id="account-bank">하나은행</span>
+            </div>
+            <div class="deposit-row">
+              <span class="deposit-label">계좌번호</span>
+              <span class="deposit-value deposit-value--account" id="account-number">000-000-00000-</span>
+            </div>
+            <div class="deposit-row">
+              <span class="deposit-label">예금주</span>
+              <span class="deposit-value" id="account-holder">이문우</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-secondary btn-block" id="copy-account-btn">
+            <svg class="icon copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+            </svg>
+            <svg class="icon check-icon is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+            <span id="copy-account-label">계좌번호 복사하기</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="hub-footer">
+      수업문의: 카카오채널톡 · <a href="tel:010-4416-1302">010-4416-1302</a><br>
+      학생승마 모집관련문의: 시청 <a href="tel:01-111-1111">01-111-1111</a><br>
+      프로그램 상세: <a href="https://www.horsepia.co.kr" target="_blank" rel="noopener">horsepia.co.kr</a>
+    </p>
+
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
